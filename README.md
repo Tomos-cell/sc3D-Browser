@@ -12,9 +12,9 @@ submiting...
 
 #### 1. Install docker and load docker image
 ```
-git clone https://github.com/Tomos-cell/sc3D-Browser
-docker pull sdas124v/sc3d_django:v1
-docker pull sdas124v/sc3d_nginx:v1
+git clone https://github.com/Tomos-cell/sc3D-Browser // download initialized database 
+docker pull sdas124v/sc3d_django:v1.0 // download sc3D-Browser program
+docker pull sdas124v/sc3d_nginx:v1.0 
 ```
 
 #### 2. Run sc3D-Browser container (for mac or linux user)

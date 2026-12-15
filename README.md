@@ -43,8 +43,8 @@ docker exec -it sc3d_django_container python manage.py migrate
 ```
 
 #### 3、Access web
-If you run it locally, please access at http://localhost:8989. 
+If you run it locally, please access http://localhost:8788. 
 
-If you run it remotely, please access http://ip:8989.
+If you run it remotely, please access http://ip:8788.
 
-If you need help about registering and uploading, please access http://ip:8989/doc.
+If you need help about registering and uploading, please access http://ip:8788/doc.
